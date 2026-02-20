@@ -1,0 +1,47 @@
+/* Background */
+.fight-section {
+    /* background: url("https://i.postimg.cc/4dpsBv8z/fight-bg.jpg") center/cover no-repeat fixed; */
+    padding: 80px 0;
+}
+
+/* Title */
+.fight-title {
+    color: #ff003c;
+    text-shadow: 0 0 15px rgba(255, 0, 60, 0.8);
+}
+
+/* Button */
+.fight-btn {
+    background: linear-gradient(45deg, #ff003c, #ff8a00);
+    color: white;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.fight-btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 20px #ff003c;
+}
+
+/* Content Boxes */
+.fight-box {
+    background: rgba(0, 0, 0, 0.6);
+    border-left: 5px solid #ff003c;
+    border-radius: 10px;
+    backdrop-filter: blur(5px);
+}
+
+/* Cards */
+.fight-card {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 12px;
+    transition: 0.3s;
+    border: 1px solid #ff003c54;
+}
+
+.fight-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 15px #ff003c;
+}

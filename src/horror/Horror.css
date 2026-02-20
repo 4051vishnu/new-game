@@ -1,0 +1,96 @@
+ .head-horror-1 {
+     /* background: #1c191d; */
+     color: hsl(0, 73%, 49%);
+     text-align: center;
+     padding: 40px 0;
+     font-size: 3rem;
+     /* letter-spacing: 2px; */
+     /* box-shadow: 0 0 20px hsla(0, 86%, 60%, 0.42); */
+     font-family: 'Creepster', cursive, Arial, sans-serif;
+     /* width: 100%; */
+     margin-bottom: 30px;
+     width: 100%;
+ }
+
+ .display-4 {
+
+     color: #f5042c;
+     font-size: 80px;
+     margin: 0 auto;
+     font-family: "Permanent Marker";
+     animation: grow 5s ease infinite alternate;
+     -webkit-animation: grow 5s ease infinite alternate;
+     -moz-animation: grow 5s ease infinite alternate;
+     -o-animation: grow 5s ease infinite alternate;
+     text-shadow: 0 0 15px #7b0202;
+     /* font-size: 1.25rem; */
+     transition: background 0.3s ease;
+
+ }
+
+ @keyframes grow {
+     0% {
+         transform: scale(1, 1);
+     }
+
+     100% {
+         transform: scale(1, 1.25);
+     }
+ }
+
+
+
+
+
+ .head-horror-1 span {
+     color: red;
+     border: none;
+     box-shadow: 0 0 15px hsl(180, 6%, 3%);
+     font-size: 1.25rem;
+     transition: background 0.3s ease;
+ }
+
+ .head-horror-1 span:hover {
+     color: #9b0a0ab9;
+     box-shadow: 0 0 25px hsl(14, 88%, 65%);
+     color: hsl(0, 92%, 44%);
+
+ }
+
+ .main-content-horror {
+     background: #24202b;
+     color: #fff;
+     padding: 40px 30px;
+     font-size: 1.2rem;
+     line-height: 1.7;
+     border-radius: 18px;
+     box-shadow: 0 0 16px #fe57576b;
+     font-family: 'Creepster', cursive, Arial, sans-serif;
+
+     margin: 0 20px;
+ }
+
+ .main-content-horror p {
+     color: #fff;
+
+
+ }
+
+ .main-content-horror h3 {
+     color: #fed357;
+     font-size: 1.4rem;
+     margin-bottom: 12px;
+
+ }
+
+ @media (max-width: 768px) {
+     .horrors {
+         font-size: 2rem;
+         padding: 25px 0;
+     }
+
+     .horrors-content {
+         padding: 25px 15px;
+         font-size: 1.1rem;
+     }
+ }

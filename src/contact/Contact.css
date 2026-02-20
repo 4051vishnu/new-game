@@ -1,0 +1,124 @@
+
+.add{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    
+}
+
+.contact-card {
+    background: #121212;
+    border: 2px solid #00ffea;
+    border-radius: 16px;
+    width: 100%;
+    max-width: 900px;
+    box-shadow: 0 0 20px #00ffea;
+    /* overflow: hidden; */
+    display: flex;
+    flex-wrap: wrap;
+    /* border: none;
+      backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px); */
+}
+
+.contact-info,
+.contact-form {
+    flex: 1 1 400px;
+    padding: 30px;
+}
+
+.contact-info {
+    border-right: 2px solid #00ffea;
+}
+
+h2 {
+    font-weight: 700;
+    font-size: 2.8rem;
+    margin-bottom: 1rem;
+    color: #00ffea;
+    text-shadow: 0 0 10px #00ffd2;
+}
+
+p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+    color: #00ffd2cc;
+}
+
+.contact-data {
+    padding-left: 0;
+}
+
+li {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #00ffd2;
+}
+
+i {
+    font-size: 1.4rem;
+    color: #096581;
+    text-shadow: 0 0 5px #00ffea;
+}
+
+
+form label {
+    color: #00ffea;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    /* display: inline-block; */
+
+}
+
+form input,
+form textarea {
+    background: #222;
+    border: 1px solid #00ffea;
+    border-radius: 8px;
+    /* color: #00ffea; */
+    padding: 10px 15px;
+    width: 100%;
+    margin-bottom: 1.5rem;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.btn-submit {
+    background: #00ffea;
+    color: #121212;
+    font-weight: 700;
+    border-radius: 12px;
+    border: none;
+    padding: 12px 20px;
+    width: 100%;
+    font-size: 1.25rem;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    box-shadow: 0 0 15px #00ffea;
+}
+
+.btn-submit:hover {
+    background: #00ffd2;
+    box-shadow: 0 0 25px #00ffd2;
+}
+
+.btn-a {
+    background: #00ffd2;
+    color: #121212;
+    border-radius: 12px;
+    border: none;
+    box-shadow: 0 0 15px #00ffea;
+    font-size: 1.25rem;
+    transition: background 0.3s ease;
+}
+
+.btn-a:hover {
+    box-shadow: 0 0 25px #00ffd2;
+    color: #121212;
+
+
+}

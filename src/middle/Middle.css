@@ -1,0 +1,233 @@
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    font-family: 'Share Tech Mono', monospace;
+    font-family: 'Share Tech Mono', monospace;
+    color: #f0f8ff;
+    /* overflow-x: hidden; */
+    /* background-repeat: no-repeat; */
+    /* background-position: center; */
+    /* background-size: cover; */
+    background: linear-gradient(-45deg, lab(27.24% 32.66 -1.08), oklab(39.948% 0.04982 -0.03002), oklab(34.144999999999996% -0.01367 0.04479), hwb(214 3% 58%));
+    background-size: 400% 400%;
+    animation: gradientBG 10s ease infinite;
+    min-height: 100vh;
+    /* display: flex; */
+    /* justify-content: center; */
+    /* align-items: center; */
+    padding: 40px 20px;
+
+    padding: 20px;
+
+}
+
+.top {
+    font-size: 150px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-style: unset;
+}
+
+.top1 {
+    font-size: 100px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-style: unset;
+}
+
+
+/* images zoom effects */
+
+.zoom {
+    /* overflow: hidden; */
+    cursor: pointer;
+    transition: transform 0.3s ease-in-out;
+}
+
+.zoom img {
+    transition: transform 0.5s ease-in-out;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.9);
+}
+
+.zoom:hover img {
+    transform: scale(1.1);
+}
+
+/* btn */
+
+.btn-v {
+    background-color: black;
+    color: white;
+    font-size: 1.2rem;
+}
+
+.btn-v:hover {
+    /* background-color: white; */
+    background: none;
+    color: #a0cfff;
+    text-shadow: 0 0 20px #00e6ff;
+
+    /* border: 1px solid black; */
+    border: none;
+
+}
+
+
+
+
+.ava-container {
+    padding: 15px;
+}
+
+.ava {
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.8);
+    width: 100%;
+    /* height: 180%; */
+    object-fit: cover;
+    border-radius: 50px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.9);
+    object-fit: cover;
+    /* border-radius: 50%;  */
+    /* padding-top: 100px;  */
+}
+
+.color-text {
+    font-size: 5rem;
+    font-weight: 800;
+    font-family: Arial, sans-serif;
+    text-transform: uppercase;
+
+    /* background: linear-gradient(90deg,
+                hsl(300, 79%, 70%),
+                hsl(180, 77%, 76%),
+                hsl(60, 100%, 74%),
+                hsl(300, 84%, 75%)); */
+    background: #232222;
+    background-size: 400% 100%;
+    /* -webkit-background-clip: text; */
+    background-clip: text;
+    color: transparent;
+    /* animation: rotateGradient 1s linear infinite; */
+}
+
+
+.footpage {
+    display: flex;
+    padding: 20px;
+    justify-content: space-between;
+
+
+}
+
+.don a {
+    padding-left: 10px;
+    /* color: red; */
+
+}
+
+
+.vill {
+    background: linear-gradient(-45deg, lch(83.27% 92.26 137.32), lch(58.68% 98 325.59), oklch(77.625% 0.13007 213.547), hwb(57 15% 68%));
+    background-size: 400% 400%;
+    animation: gradientBG 10s ease infinite;
+    border-radius: 20px;
+    padding: 7px;
+    cursor: pointer;
+}
+
+@keyframes gradientBG {
+    0% {
+        background-position: 0% 0%;
+    }
+
+    50% {
+        background-position: 100% 100%;
+    }
+
+    100% {
+        background-position: 0% 0%;
+
+    }
+}
+
+
+.clear {
+    background: linear-gradient(-45deg, oklab(30.121% -0.01111 0.00768), rgb(243, 140, 178), rgb(237, 216, 83), lab(59.31% 58.24 10.54));
+    background-size: 400% 400%;
+    animation: gradientBG 10s ease infinite;
+    border-radius: 10px;
+    padding: 7px;
+    cursor: pointer;
+}
+
+@keyframes gradientBG {
+    0% {
+        background-position: 0% 0%;
+    }
+
+    50% {
+        background-position: 100% 100%;
+    }
+
+    100% {
+        background-position: 0% 0%;
+
+    }
+}
+
+.horror {
+    color: white;
+    border-radius: 20px;
+    transition: background-color 0.5s ease, color 0.3s ease;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(-45deg, lch(53.86% 97.84 42.14), oklab(25.434% 0.08189 0.04822), rgb(245, 65, 65), hwb(8 9% 9% / 0.27));
+    background-size: 400% 400%;
+    animation: gradientBG 10s ease infinite;
+    margin-left: 35%;
+    text-shadow: 0 0 10px #00ffd2;
+
+
+}
+
+.racing {
+    color: white;
+    border-radius: 20px;
+    transition: background-color 0.5s ease, color 0.3s ease;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(-45deg, oklab(78.601% -0.09817 -0.07818), oklab(51.593% 0.01022 -0.24407), rgb(1, 49, 57), lab(92.94% -20.96 -6.82));
+    background-size: 400% 400%;
+    animation: gradientBG 10s ease infinite;
+    margin-left: 35%;
+    text-shadow: 0 0 10px #00ffd2;
+
+
+}
+
+.fight {
+    color: white;
+    border-radius: 20px;
+    transition: background-color 0.5s ease, color 0.3s ease;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(-45deg, oklab(49.425000000000004% -0.12351 0.09607), oklab(55.995% 0.17954 0.11183), rgb(6, 24, 220), lab(68.18% -10.44 70.03));
+    background-size: 400% 400%;
+    animation: gradientBG 10s ease infinite;
+    margin-left: 35%;
+    text-shadow: 0 0 10px #00ffd2;
+
+}
+
+.vanakam {
+    box-shadow: 0 0 15px hsl(180, 5%, 65%);
+    border-radius: 20px;
+
+}
+
+.game h1 {
+    text-shadow: 0 10px lab(59.9% 82.19 -51.67);
+
+}

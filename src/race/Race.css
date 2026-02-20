@@ -1,0 +1,41 @@
+.horror-section {
+    background: linear-gradient(135deg, #0a0a0a, #1b1b1b);
+    min-height: 100vh;
+}
+
+.racing-title {
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #ff0037;
+    text-shadow: 0 0 10px #ff0037;
+}
+
+.racing-btn {
+    background: #ff0037;
+    color: white;
+    border-radius: 30px;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+.racing-btn:hover {
+    background: #ff3757;
+    transform: scale(1.05);
+}
+
+.content-box {
+    background: #111;
+    border-left: 4px solid #ff0037;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #000;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 5px;
+    line-height: 1.6;
+}
